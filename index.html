@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-light">
+    <nav
+      class="navbar navbar-ligth bg-body-tertiary d-flex justify-content-between p-4"
+    >
+      <div class="container-fluid px-5">
+        <a class="navbar-brand" href="#">
+          <i class="bi bi-instagram"></i>
+          Instagram
+        </a>
+        <div class="d-flex" id="navbarSupportedContent">
+          <button
+            class="btn btn-sm btn-success me-2"
+            type="button"
+            data-bs-toggle="modal"
+            data-bs-target="#exampleModal"
+          >
+            Create a new post
+          </button>
+          <!-- DROPDOWN -->
+          <div class="dropdown">
+            <button
+              class="btn btn-secondary btn-sm dropdown-toggle"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <i class="bi bi-gear"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Profile</a></li>
+              <li><a class="dropdown-item" href="#">Accesibility</a></li>
+              <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li>
+                <a class="dropdown-item tex-danger fw-bold" href="#">Log out</a>
+              </li>
+            </ul>
+          </div>
+          <!-- FIN DROPDOWN-->
+        </div>
+      </div>
+    </nav>
+    <!-- Modal -->
+
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">
+              Create a new post
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="p-3">
+            <label class="fw-bold mb-2">Caption:</label>
+            <textarea
+              class="form-control"
+              rows="3"
+              placeholder="Add the caption of your post here"
+            ></textarea>
+            <div class="modal-footer justify-content-between">
+              <span>
+                <i class="bi bi-camera"></i>
+                <i class="bi bi-geo-alt"></i>
+              </span>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-success">Publish</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--NAV & TAB-->
+    <ul
+      class="nav nav-tabs justify-content-center border-0 mt-3"
+      id="myTab"
+      role="tablist"
+    >
+      <li class="nav-item">
+        <button
+          class="nav-link active"
+          id="grid-tab"
+          data-bs-toggle="tab"
+          data-bs-target="#grid-pane"
+          type="button"
+          role="tab"
+        >
+          <i class="bi bi-grid-3x3"></i>
+        </button>
+      </li>
+      <li class="nav-item">
+        <button
+          class="nav-link"
+          id="feed-tab"
+          data-bs-toggle="tab"
+          data-bs-target="#feed-pane"
+          type="button"
+          role="tab"
+        >
+          <i class="bi bi-square-fill"></i>
+        </button>
+      </li>
+    </ul>
+    <!-- Tab panes -->
+    <div class="tab-content mt-3" id="myTabContent">
+      <div
+        class="tab-pane fade show active container"
+        id="grid-pane"
+        role="tabpanel"
+        tabindex="0"
+      >
+        <div class="row g-3  mb-4">
+          <div class="col-4">
+            <img
+              src="https://imgs.search.brave.com/UEjIVWBNHiHi7vMFbqeFYfZzBirpXRpgc-2Xx8vLyr8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTIy/NDEzMDc2NC9lcy9m/b3RvL3BlcnJvLWRl/LWdhbmFkby1hdXN0/cmFsaWFuby1pbS1o/ZXJic3QuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPXpJZEV5/NjNZUVpVVWNJR1Fx/TGtfeWpxWFVhMUd5/Q2VJczZIaVFXeHNZ/ajg9"
+              class="grid-img"
+              alt="Post 1"
+            />
+          </div>
+          <div class="col-4">
+            <img
+              src="https://imgs.search.brave.com/pXr4qpsk3hNEstyDuBobRfyfj4vhnDXuM9vX4yqmLM8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cy4x/MjNyZi5jb20vNDUw/d20vaWFrb3Zlbmtv/L2lha292ZW5rbzE4/MTAvaWFrb3Zlbmtv/MTgxMDAwOTg0LzEx/MDc0NzEzMC1jb25j/JUMzJUE5bnRyZXNl/LWVuLXRyZXMtZGFt/YXMteS11bi1ob21i/cmUtcXVlLWxsZXZh/bi1tb2NoaWxhcy1k/dXJhbnRlLXN1LWFz/Y2Vuc28tYS1sYS1j/aW1hLXVuYS1wYXJl/amEuanBnP3Zlcj02"
+              class="grid-img"
+              alt="Post 2"
+            />
+          </div>
+          <div class="col-4">
+            <img
+              src="https://imgs.search.brave.com/74AhyhlebYdFKgRsS-bkzjQzPgCmDx8TYr6xjXIEWNg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE1/MjczMzcyMy9lcy9m/b3RvL3VuYS1wYXJl/amEtZmVsaXotY29u/LXRhYmxhcy1kZS1z/dXJmLXByZXBhciVD/MyVBMW5kb3NlLXBh/cmEtbGEtYWNjaSVD/MyVCM24uanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPUR3SHNJ/VzB0RnY0RzUzb2hu/Nk5jYWpEa0NCUThS/X1NEdHg0VlAxcVZQ/ZkU9"
+              class="grid-img"
+              alt="Post 3"
+            />
+          </div>
+          <div class="col-4">
+            <img
+              src="https://imgs.search.brave.com/Tl-n7oR7GK6rTAHUW73AI4ylSSNNakSfA48-1Pxvcf8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zMy5w/cGxsc3RhdGljcy5j/b20vaWRlYWwvd3d3/L211bHRpbWVkaWEv/MjAxOTExLzExL21l/ZGlhL2NvbGxhZ2Ut/Y2l1ZGFkZXMtbXVu/ZG8uanBn"
+              class="grid-img"
+              alt="Post 4"
+            />
+          </div>
+          <div class="col-4">
+            <img
+              src="https://imgs.search.brave.com/YQMZR8rgYB7VyOjcPrZf2MVTb1HdgS9F5Vrwo6arFXc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4w/LnVuY29tby5jb20v/ZXMvcG9zdHMvOC80/LzkvZXNxdWlfNTI5/NDhfMF82MDAuanBn"
+              class="grid-img"
+              alt="Post 5"
+            />
+          </div>
+          <div class="col-4">
+            <img
+              src="https://imgs.search.brave.com/eTAMk1PKar_D9GqmM7rdLrhTiIq7y5Jr6fc7AQJuAH0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzIv/MzEwLzAzNi9zbWFs/bC90ZWNobm9sb2d5/LWJhY2tncm91bmQt/Y29tcHV0ZXIta2V5/Ym9hcmQtd2l0aC1m/YWxsaW5nLWJpbmFy/eS1jb2RlLWRpZ2l0/YWwtZGF0YS1zdHJl/YW0tY29tcHV0aW5n/LXBob3RvLmpwZw"
+              class="grid-img"
+              alt="Post 6"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="feed-pane" role="tabpanel" tabindex="0">
+        <div class="feed-container">
+          <!--CARD 1-->
+          <div class="card mb-4">
+            <div
+              class="card-header bg-white d-flex justify-content-between align-items-center"
+            >
+              <span class="fw-bold">The pleasure of surfing with friends</span>
+              <small class="text-muted">12/12</small>
+            </div>
+            <img
+              src="https://imgs.search.brave.com/ZFrHvxk69qQE1vn5fC63MetvJa-QYWDulxCmeDIXG3M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvOTA5/NTc1MDk2L2VzL2Zv/dG8vYW1pZ29zLWNv/cnJpZW5kby1lbi1l/bC1vYyVDMyVBOWFu/by1jb24tc3VzLXRh/Ymxhcy1kZS1zdXJm/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz1ORGtULUFZNlhh/a0c5b3VkUzRJZVR1/NXk2QVlrVUV5Mmlw/VEl6Yjd1d29nPQ"
+              class="card-img-top"
+              alt="Horizontal"
+            />
+            <div class="card-body">
+              <p class="card-text">
+                <strong>204 Likes</strong> This is an example of very good photo
+                that you can post on isntagram
+              </p>
+            </div>
+          </div>
+          <!--CARD 2-->
+          <div class="card mb-4">
+            <div
+              class="card-header bg-white d-flex justify-content-between align-items-center"
+            >
+              <span class="fw-bold">My beautiful dog Lua</span>
+              <small class="text-muted">12/13</small>
+            </div>
+            <img
+              src="https://imgs.search.brave.com/LsIQ4oLcYsNkzLzQjkueMr1ste5wSkOPZ3TrDDoilyM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cHVyaW5hLmVzL3Np/dGVzL2RlZmF1bHQv/ZmlsZXMvc3R5bGVz/L3R0dF9pbWFnZV81/MTAvcHVibGljLzIw/MjQtMDIvc2l0ZXNk/ZWZhdWx0ZmlsZXNz/dHlsZXNzcXVhcmVf/bWVkaXVtXzQ0MHg0/NDBwdWJsaWMyMDIy/LTA4YXVzdHJhbGlh/bjIwY2F0dGxlMjBk/b2cuanBnP2l0b2s9/bmJGQnV6eXg"
+              class="card-img-top"
+              alt="Vertical"
+            />
+            <div class="card-body">
+              <p class="card-text">
+                <strong>204 Likes</strong>This is an example of very good photo
+                that you can post on instagram
+              </p>
+            </div>
+          </div>
+          <!--CARD 3-->
+          <div class="card mb-4">
+            <div
+              class="card-header bg-white d-flex justify-content-between align-items-center"
+            >
+              <span class="fw-bold">Cinque Terre, Manarola Italy</span>
+              <small class="text-muted">12/13</small>
+            </div>
+            <img
+              src="https://imgs.search.brave.com/FmozP5isVl6NPK60jE9_a64GIWRaFgRUK3WBM8KiBTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aGVja3RpY3RyYXZl/bHMuY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDE0LzExL0Np/bnF1ZS1UZXJyZS1N/YW5hcm9sYS1TdW5z/ZXQuanBn"
+              class="card-img-top"
+              alt="Vertical"
+            />
+            <div class="card-body">
+              <p class="card-text">
+                <strong>1500 Likes</strong>This is an example of very good photo
+                that you can post on instagram
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
